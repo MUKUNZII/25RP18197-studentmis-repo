@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  25rp18197-php:
+    build: .
+    container_name: 25rp18197-php
+    restart: unless-stopped
+    ports:
+      - "8085:80"        # Access via http://localhost:8080
+    volumes:
+      - ./:/var/www/html:cached
